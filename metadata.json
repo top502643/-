@@ -1,0 +1,6 @@
+{
+  "name": "거지 키우기",
+  "description": "빈 깡통에서 시작해 거대 재벌로 성장하는 유쾌한 방치형 클릭커 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
